@@ -1,0 +1,69 @@
+
+
+/* Table styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+#main-container {
+    background-color: yellow;
+    width: 600px;
+    margin: 50px auto;
+    background: #fff;
+    border: 1px solid #ccc;
+}
+#header {
+    padding: 10px;
+    text-align: center;
+    background-color: #e3e70b;
+}
+
+#header h1 {
+    color: rgb(5, 5, 5);
+    display: inline-block;
+    padding: 5px 15px;
+    margin: 0;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#button-section {
+    background-color: #4dd2ff; 
+    padding: 15px;
+    text-align: center;
+}
+
+#load-button {
+    background: #fff;
+    border: 1px solid #777;
+    padding: 5px 15px;
+    cursor: pointer;
+    font-size: 20px;
+    
+}
+#table-data {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: Arial, sans-serif;
+}
+
+#table-data th, #table-data td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+#table-data th {
+    background-color: #3498db; /* blue header */
+    color: #fff;
+}
+
+#table-data tr:nth-child(even) {
+    background-color: #f2f2f2; /* zebra stripes */
+}
+
+#table-data tr:hover {
+    background-color: #ddd; /* hover effect */
+}
